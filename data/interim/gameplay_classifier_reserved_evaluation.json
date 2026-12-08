@@ -1,0 +1,1515 @@
+{
+  "seed": 42,
+  "source_sha256": {
+    "data/interim/aspect_similarity_500_draft.xlsx": "24bfbb4bd80d0063e378c62b65413d90686791a3a2aa36b028aed0bd5a528fc7",
+    "data/interim/similarity_expansion/development_candidates.xlsx": "76ba0a3b32d143f07b418edefe3d0ed9cd31b8c1729b22bfcf1605123bfc4920",
+    "data/interim/similarity_expansion/evaluation_candidates.xlsx": "c7f12eba49fcb78bab60642b65064e170c63530739117daeabed52e9cfffd204",
+    "models/artifacts/baseline/metadata.json": "e734f12707b927f05cdd9f856b907e9baf60f36be6db7c0a943319792977b929"
+  },
+  "note": "AI-drafted and partially reviewed labels; not an independent final test.",
+  "reserved_anchor_ids": [
+    200510,
+    214490,
+    220200,
+    305620,
+    323190,
+    391540,
+    427520,
+    620980,
+    698780,
+    739630,
+    782330,
+    945360,
+    960090,
+    1145360,
+    1172380
+  ],
+  "evaluation_pairs": [
+    {
+      "anchor": 1145360,
+      "candidate": 1593500,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 740130,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 1222680,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 107100,
+      "label": 2
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 239030,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 641990,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 2358720,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 391540,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 555570,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 346900,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 552500,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 241930,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 1145350,
+      "label": 2
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 588650,
+      "label": 2
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 278360,
+      "label": 0
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 1217060,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 524220,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 200710,
+      "label": 1
+    },
+    {
+      "anchor": 1145360,
+      "candidate": 11020,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 212680,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 648800,
+      "label": 1
+    },
+    {
+      "anchor": 427520,
+      "candidate": 2623190,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 1366540,
+      "label": 2
+    },
+    {
+      "anchor": 427520,
+      "candidate": 1091500,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 2379780,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 457140,
+      "label": 1
+    },
+    {
+      "anchor": 427520,
+      "candidate": 884660,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 2670630,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 526870,
+      "label": 2
+    },
+    {
+      "anchor": 427520,
+      "candidate": 368230,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 105600,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 284160,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 30,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 244850,
+      "label": 1
+    },
+    {
+      "anchor": 427520,
+      "candidate": 1868140,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 286160,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 265930,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 686810,
+      "label": 0
+    },
+    {
+      "anchor": 427520,
+      "candidate": 1454400,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 319630,
+      "label": 1
+    },
+    {
+      "anchor": 391540,
+      "candidate": 524220,
+      "label": 1
+    },
+    {
+      "anchor": 391540,
+      "candidate": 261570,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 306130,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 17390,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 1056640,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 644560,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 12120,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 35450,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 1217060,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 223710,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 1145350,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 274170,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 1903340,
+      "label": 1
+    },
+    {
+      "anchor": 391540,
+      "candidate": 918570,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 552500,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 200710,
+      "label": 1
+    },
+    {
+      "anchor": 391540,
+      "candidate": 24240,
+      "label": 0
+    },
+    {
+      "anchor": 391540,
+      "candidate": 107100,
+      "label": 1
+    },
+    {
+      "anchor": 391540,
+      "candidate": 1313140,
+      "label": 1
+    },
+    {
+      "anchor": 220200,
+      "candidate": 212680,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 359320,
+      "label": 1
+    },
+    {
+      "anchor": 220200,
+      "candidate": 219740,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 208090,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 282070,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 107410,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 1366540,
+      "label": 1
+    },
+    {
+      "anchor": 220200,
+      "candidate": 211820,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 530700,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 244850,
+      "label": 1
+    },
+    {
+      "anchor": 220200,
+      "candidate": 761890,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 409710,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 1167630,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 774171,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 550650,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 361420,
+      "label": 1
+    },
+    {
+      "anchor": 220200,
+      "candidate": 457140,
+      "label": 1
+    },
+    {
+      "anchor": 220200,
+      "candidate": 270880,
+      "label": 0
+    },
+    {
+      "anchor": 220200,
+      "candidate": 319510,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 838350,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 17390,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 219640,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 240,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 1167630,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 774171,
+      "label": 1
+    },
+    {
+      "anchor": 620980,
+      "candidate": 219150,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 322170,
+      "label": 1
+    },
+    {
+      "anchor": 620980,
+      "candidate": 4560,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 232770,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 245170,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 223750,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 588650,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 1771300,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 1274570,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 274170,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 107410,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 268910,
+      "label": 0
+    },
+    {
+      "anchor": 620980,
+      "candidate": 2694490,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 287700,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 427730,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 201270,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 218620,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 1089350,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 438740,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 65800,
+      "label": 1
+    },
+    {
+      "anchor": 960090,
+      "candidate": 214950,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 813780,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 307780,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 268500,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 251570,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 209000,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 200510,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 1903340,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 3590,
+      "label": 2
+    },
+    {
+      "anchor": 960090,
+      "candidate": 477160,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 201790,
+      "label": 1
+    },
+    {
+      "anchor": 960090,
+      "candidate": 219740,
+      "label": 0
+    },
+    {
+      "anchor": 960090,
+      "candidate": 105600,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 322330,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 1222680,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 1049590,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 223710,
+      "label": 1
+    },
+    {
+      "anchor": 739630,
+      "candidate": 99900,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 251570,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 268910,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 1966720,
+      "label": 1
+    },
+    {
+      "anchor": 739630,
+      "candidate": 50130,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 552500,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 322170,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 319510,
+      "label": 1
+    },
+    {
+      "anchor": 739630,
+      "candidate": 3241660,
+      "label": 1
+    },
+    {
+      "anchor": 739630,
+      "candidate": 1332010,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 755790,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 381210,
+      "label": 1
+    },
+    {
+      "anchor": 739630,
+      "candidate": 424840,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 241930,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 1174180,
+      "label": 0
+    },
+    {
+      "anchor": 739630,
+      "candidate": 550,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 113400,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 1097150,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 252490,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 291550,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 1222140,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 381210,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 838350,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 629760,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 477160,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 1085660,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 1966720,
+      "label": 1
+    },
+    {
+      "anchor": 945360,
+      "candidate": 648800,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 1599340,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 322330,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 218620,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 220200,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 223470,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 444090,
+      "label": 0
+    },
+    {
+      "anchor": 945360,
+      "candidate": 1240440,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 219740,
+      "label": 1
+    },
+    {
+      "anchor": 305620,
+      "candidate": 2050650,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 814380,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 294100,
+      "label": 1
+    },
+    {
+      "anchor": 305620,
+      "candidate": 233450,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 1086940,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 368230,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 1326470,
+      "label": 1
+    },
+    {
+      "anchor": 305620,
+      "candidate": 1092790,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 212680,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 232770,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 242760,
+      "label": 1
+    },
+    {
+      "anchor": 305620,
+      "candidate": 8190,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 264710,
+      "label": 2
+    },
+    {
+      "anchor": 305620,
+      "candidate": 812140,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 282070,
+      "label": 1
+    },
+    {
+      "anchor": 305620,
+      "candidate": 363970,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 466560,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 335240,
+      "label": 0
+    },
+    {
+      "anchor": 305620,
+      "candidate": 701160,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 355180,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 30,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 238320,
+      "label": 2
+    },
+    {
+      "anchor": 214490,
+      "candidate": 391720,
+      "label": 1
+    },
+    {
+      "anchor": 214490,
+      "candidate": 252950,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 286690,
+      "label": 1
+    },
+    {
+      "anchor": 214490,
+      "candidate": 418370,
+      "label": 2
+    },
+    {
+      "anchor": 214490,
+      "candidate": 264710,
+      "label": 1
+    },
+    {
+      "anchor": 214490,
+      "candidate": 403640,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 13520,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 424840,
+      "label": 1
+    },
+    {
+      "anchor": 214490,
+      "candidate": 360,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 380,
+      "label": 1
+    },
+    {
+      "anchor": 214490,
+      "candidate": 431240,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 40,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 394360,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 225540,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 1100600,
+      "label": 0
+    },
+    {
+      "anchor": 214490,
+      "candidate": 883710,
+      "label": 2
+    },
+    {
+      "anchor": 214490,
+      "candidate": 990080,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 380,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 1237970,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 40,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 1229490,
+      "label": 2
+    },
+    {
+      "anchor": 782330,
+      "candidate": 2399830,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 1721470,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 617290,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 435150,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 414340,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 262060,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 644560,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 213670,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 360,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 646910,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 286690,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 201810,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 30,
+      "label": 0
+    },
+    {
+      "anchor": 782330,
+      "candidate": 379720,
+      "label": 2
+    },
+    {
+      "anchor": 782330,
+      "candidate": 70,
+      "label": 1
+    },
+    {
+      "anchor": 782330,
+      "candidate": 420,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 322330,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 236850,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 648350,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 12210,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 1361210,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 105450,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 1091500,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 3241660,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 394360,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 219740,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 1250410,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 239030,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 368230,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 282070,
+      "label": 2
+    },
+    {
+      "anchor": 323190,
+      "candidate": 281990,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 286690,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 444090,
+      "label": 0
+    },
+    {
+      "anchor": 323190,
+      "candidate": 701160,
+      "label": 1
+    },
+    {
+      "anchor": 323190,
+      "candidate": 39210,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 221380,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 1966720,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 2183900,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 534380,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 201270,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 212680,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 1142710,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 205100,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 1086940,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 3590,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 880940,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 214950,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 630,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 231430,
+      "label": 1
+    },
+    {
+      "anchor": 200510,
+      "candidate": 239140,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 227300,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 268500,
+      "label": 2
+    },
+    {
+      "anchor": 200510,
+      "candidate": 255710,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 1203620,
+      "label": 0
+    },
+    {
+      "anchor": 200510,
+      "candidate": 644930,
+      "label": 1
+    },
+    {
+      "anchor": 698780,
+      "candidate": 2001120,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 262410,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 2709570,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 1260320,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 779340,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 1942280,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 700330,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 319630,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 1222700,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 813820,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 881020,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 395170,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 1203620,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 346900,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 370910,
+      "label": 1
+    },
+    {
+      "anchor": 698780,
+      "candidate": 532210,
+      "label": 1
+    },
+    {
+      "anchor": 698780,
+      "candidate": 65800,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 3240220,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 278360,
+      "label": 0
+    },
+    {
+      "anchor": 698780,
+      "candidate": 524220,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 1286830,
+      "label": 1
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 205100,
+      "label": 1
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 12200,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 17410,
+      "label": 1
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 299360,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 8190,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 65800,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 240720,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 1938090,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 767560,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 1167630,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 356190,
+      "label": 1
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 203160,
+      "label": 1
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 500,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 241930,
+      "label": 1
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 12210,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 225540,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 1304930,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 108710,
+      "label": 0
+    },
+    {
+      "anchor": 1172380,
+      "candidate": 620,
+      "label": 0
+    }
+  ],
+  "classifier_pool_filter": {
+    "source_split_sha256": "0429cf3e89e193f37d989808dd6c9e70a8b277612bb0b0c120cb36d008f9d33d",
+    "review_pool_sha256": "c024932db1d9e2ba5983c0cf74219ed8f8c1612e8c7e78b3ac8366f50474a4e5",
+    "counts": {
+      "evaluation_pairs": {
+        "original": 299,
+        "removed": 4,
+        "remaining": 295
+      }
+    }
+  }
+}

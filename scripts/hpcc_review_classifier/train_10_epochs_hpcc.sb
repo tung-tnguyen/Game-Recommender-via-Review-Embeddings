@@ -1,0 +1,25 @@
+#!/bin/bash --login
+#SBATCH --job-name=review-distilbert-10
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --gpus=h200:1
+#SBATCH --mem=16G
+#SBATCH --time=02:00:00
+#SBATCH --output=logs/%x-%j.out
+
+set -euo pipefail
+cd "${SLURM_SUBMIT_DIR:?Submit this job from the Recommender directory}"
+
+export HF_HOME="$PWD/.cache/huggingface"
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK:-1}"
+
+PYTHON="$PWD/env/bin/python"
+"$PYTHON" -c 'import torch; assert torch.cuda.is_available(), "CUDA unavailable; refusing to run on CPU"; print("GPU:", torch.cuda.get_device_name(0), flush=True)'
+
+"$PYTHON" scripts/hpcc_review_classifier/train.py \
+    --data data/interim/review_labels_approved_1170.csv \
+    --output "runs/distilbert-10epoch-${SLURM_JOB_ID}" \
+    --epochs 10 \
+    --local-files-only
