@@ -1,4 +1,0 @@
-{"epoch": 0, "train_loss": null, "ndcg_at_10": 0.8638743433580758, "eligible_anchors": 12, "pairs": 239, "trainable_parameters": 22713216, "total_parameters": 22713216, "elapsed_seconds": 5.88}
-{"epoch": 1, "train_loss": 0.011840346293931568, "epoch_seconds": 1332.8, "ndcg_at_10": 0.9122853246246815, "eligible_anchors": 12, "pairs": 239, "trainable_parameters": 22713216, "total_parameters": 22713216, "elapsed_seconds": 1338.69}
-{"epoch": 2, "train_loss": 0.0021240780392494667, "epoch_seconds": 1326.85, "ndcg_at_10": 0.8811564573969887, "eligible_anchors": 12, "pairs": 239, "trainable_parameters": 22713216, "total_parameters": 22713216, "elapsed_seconds": 2665.54}
-{"epoch": 3, "train_loss": 0.001718877690076893, "epoch_seconds": 1327.38, "ndcg_at_10": 0.9121246078832073, "eligible_anchors": 12, "pairs": 239, "trainable_parameters": 22713216, "total_parameters": 22713216, "elapsed_seconds": 3992.92}
