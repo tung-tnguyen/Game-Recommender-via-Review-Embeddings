@@ -1,0 +1,15 @@
+evaluation:
+  k_values: [5, 10, 20]
+  test_size: 0.2
+  random_seed: 42
+
+models:
+  - tag_baseline
+  - base_sentence_transformer
+  - fine_tuned_sentence_transformer
+  - collaborative_filtering
+  - hybrid_ranker
+
+outputs:
+  metrics_dir: reports/metrics
+  figures_dir: reports/figures

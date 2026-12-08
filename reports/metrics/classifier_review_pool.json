@@ -1,0 +1,20 @@
+{
+  "catalog_games": 494,
+  "excluded_games_fewer_than_four_passes": [
+    34330,
+    42680,
+    439700,
+    471710,
+    550900,
+    1506830
+  ],
+  "excluded_games_fewer_than_four_after_template_removal": [
+    365670
+  ],
+  "detected_checkbox_reviews_removed": 6,
+  "duplicate_reviews_removed": 90,
+  "remaining_games": 487,
+  "remaining_reviews": 13036,
+  "threshold": 0.5,
+  "note": "Uses the existing high-precision checkbox heuristic. Only current direct-tag catalog games are included. Raw data and old splits are unchanged."
+}

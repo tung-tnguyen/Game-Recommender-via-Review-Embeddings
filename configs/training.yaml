@@ -1,0 +1,31 @@
+model:
+  base_model_name: sentence-transformers/all-MiniLM-L6-v2
+  output_dir: models/artifacts/fine_tuned_sentence_transformer
+
+baseline:
+  artifact_dir: models/artifacts/baseline
+  device: cpu
+  local_files_only: true
+  batch_size: 64
+  max_seq_length: 256
+  tier_weights:
+    A: 1.0
+    B: 0.7
+    C: 0.3
+  tag_sources: [steamspy, genre]
+  combined_review_weight: 0.7
+
+training:
+  loss: triplet
+  batch_size: 32
+  epochs: 3
+  learning_rate: 0.00002
+  warmup_ratio: 0.1
+  random_seed: 42
+
+triplets:
+  positive_sources:
+    - shared_tags
+    - co_review
+  negative_sampling: hard
+  negatives_per_anchor: 5

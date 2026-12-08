@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Data and model artifacts
+data/raw/*
+data/interim/*
+data/processed/*
+models/artifacts/*
+reports/figures/*
+reports/metrics/*
+
+# Keep directory placeholders
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!models/artifacts/.gitkeep
+!reports/figures/.gitkeep
+!reports/metrics/.gitkeep
+
+# Shareable game-level data and evaluation results
+!data/interim/gameplay_classifier_split.json
+!data/interim/gameplay_classifier_reserved_evaluation.json
+!data/processed/games.parquet
+!data/processed/steam_ranked_tags.parquet
+!reports/metrics/classifier_all_gameplay_tag_blend_75_validation.json
+!reports/metrics/classifier_all_validation_pair_scores.parquet
+!reports/metrics/classifier_review_pool.json
+!reports/metrics/review_coverage_by_game.csv
+
+# Selected classifier checkpoint and evaluation report
+!models/artifacts/review_classifier/
+models/artifacts/review_classifier/*
+!models/artifacts/review_classifier/hpcc/
+models/artifacts/review_classifier/hpcc/*
+!models/artifacts/review_classifier/hpcc/distilbert-10epoch-22225282/
+models/artifacts/review_classifier/hpcc/distilbert-10epoch-22225282/*
+!models/artifacts/review_classifier/hpcc/distilbert-10epoch-22225282/model/
+!models/artifacts/review_classifier/hpcc/distilbert-10epoch-22225282/model/**
+!models/artifacts/review_classifier/hpcc/distilbert-10epoch-22225282/report.json
+!models/artifacts/review_classifier/hpcc/distilbert-10epoch-22225282/training_log.jsonl
+
+# Gameplay model and training logs used in the reported comparison
+!models/artifacts/gameplay_embedder/
+models/artifacts/gameplay_embedder/*
+!models/artifacts/gameplay_embedder/hpcc/
+models/artifacts/gameplay_embedder/hpcc/*
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-full-22463427-0/
+models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-full-22463427-0/*
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-full-22463427-0/config.json
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-full-22463427-0/training_log.jsonl
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-freeze-bottom-22463427-1/
+models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-freeze-bottom-22463427-1/*
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-freeze-bottom-22463427-1/config.json
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-freeze-bottom-22463427-1/training_log.jsonl
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-freeze-bottom-22463427-1/best_model/
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-freeze-bottom-22463427-1/best_model/**
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-gradual-22463427-2/
+models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-gradual-22463427-2/*
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-gradual-22463427-2/config.json
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-gradual-22463427-2/training_log.jsonl
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-lora-22463427-3/
+models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-lora-22463427-3/*
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-lora-22463427-3/config.json
+!models/artifacts/gameplay_embedder/hpcc/gameplay-classifier-all-lora-22463427-3/training_log.jsonl
+
+# Local files
+.DS_Store
+*.log

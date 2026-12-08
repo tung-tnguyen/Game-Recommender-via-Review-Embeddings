@@ -1,0 +1,17 @@
+pandas
+pyarrow
+openpyxl
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+pyyaml
+tqdm
+requests
+sentence-transformers
+torch
+implicit
+faiss-cpu
+mlflow
+jupyter

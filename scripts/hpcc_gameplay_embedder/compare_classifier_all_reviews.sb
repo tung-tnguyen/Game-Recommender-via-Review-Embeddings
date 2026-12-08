@@ -1,0 +1,40 @@
+#!/bin/bash --login
+#SBATCH --job-name=gameplay-all-reviews
+#SBATCH --array=0-3%1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --gpus=1
+#SBATCH --mem=32G
+#SBATCH --time=08:00:00
+#SBATCH --output=logs/%x-%A_%a.out
+
+set -euo pipefail
+cd "${SLURM_SUBMIT_DIR:?Submit from the Recommender directory}"
+module load Python/3.11.3-GCCcore-12.3.0
+export HF_HOME="$PWD/.cache/huggingface"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONNOUSERSITE=1
+export OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK:-2}"
+unset PYTHONPATH
+
+TASK="${SLURM_ARRAY_TASK_ID:?}"
+case "$TASK" in
+    0) METHOD=full ;;
+    1) METHOD=freeze-bottom ;;
+    2) METHOD=gradual ;;
+    3) METHOD=lora ;;
+    *) echo "Unknown array task" >&2; exit 1 ;;
+esac
+PYTHON="$PWD/env/bin/python"
+"$PYTHON" -m scripts.validate_classifier_training_input
+"$PYTHON" -c 'import torch; assert torch.cuda.is_available(), "CUDA unavailable"; print("GPU:", torch.cuda.get_device_name(0), flush=True)'
+if [[ "$METHOD" == lora ]]; then
+    "$PYTHON" -c 'import peft; print("PEFT:", peft.__version__, flush=True)'
+fi
+"$PYTHON" -m src.models.fine_tune_embeddings \
+    --split data/interim/gameplay_classifier_split.json \
+    --reviews data/processed/classifier_review_candidates.parquet \
+    --output "runs/gameplay-classifier-all-${METHOD}-${SLURM_ARRAY_JOB_ID}-${SLURM_ARRAY_TASK_ID}" \
+    --method "$METHOD" --frozen-layers 3 --unfreeze-epoch 2 \
+    --epochs 3 --batch-size 1 --reviews-per-game 0 --encoding-batch-size 8 \
+    --activation-checkpointing --require-complete-coverage --log-every 50 \
+    --max-length 256 --learning-rate 0.00002 --seed 42 --local-files-only

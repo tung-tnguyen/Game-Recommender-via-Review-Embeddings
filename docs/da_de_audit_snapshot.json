@@ -1,0 +1,525 @@
+{
+  "audit_version": 1,
+  "inputs": {
+    "data/raw/steam_app_ids.csv": {
+      "bytes": 13408,
+      "modified_utc": "2026-06-23T00:41:37.601477+00:00",
+      "sha256": "d79cfd6eb31a8fffdd31608b74d8936ed93e0bc53a3b7d0cc7df0c6b03de7d51"
+    },
+    "data/raw/steam_metadata.csv": {
+      "bytes": 149459,
+      "modified_utc": "2026-06-23T01:03:06.197553+00:00",
+      "sha256": "9a28f3eae6c117bdc6d99e89050ef50fff77f630c1bc022d1a69f74a6babf0bd"
+    },
+    "data/raw/steam_reviews.csv": {
+      "bytes": 17101425,
+      "modified_utc": "2026-06-23T01:03:06.547449+00:00",
+      "sha256": "a2b69bc39ab6de1677a2fc07d3ea556df5687085556435236b8066bc355fd01c"
+    },
+    "data/raw/steamspy_metadata.jsonl": {
+      "bytes": 138657,
+      "modified_utc": "2026-06-23T01:03:06.551285+00:00",
+      "sha256": "e7499210e1b8c2cd3d7ae8143216f4b785d6ea4329b00569ee9e754f9a4a4e36"
+    },
+    "data/processed/games.parquet": {
+      "bytes": 40741,
+      "modified_utc": "2026-11-14T23:22:28.220118+00:00",
+      "sha256": "6345328bdc808d9ee9ca80f0eef0f1c039a30479db6493119bcacf0a9a347c2d"
+    },
+    "data/processed/reviews.parquet": {
+      "bytes": 6604690,
+      "modified_utc": "2026-11-14T23:22:28.271015+00:00",
+      "sha256": "64b6d83aa37e4df42ef9635b8861cf00c48c9a9b10ea48f43925e03c1be48b62"
+    },
+    "data/processed/representation_reviews.parquet": {
+      "bytes": 5182371,
+      "modified_utc": "2026-11-14T23:22:28.307295+00:00",
+      "sha256": "b3ff25fe99774fbf6e6e47d9da70521d2d9f28c8efb4cc503c32d73e16ad3a51"
+    },
+    "data/processed/game_tags.parquet": {
+      "bytes": 30398,
+      "modified_utc": "2026-11-14T23:22:28.312523+00:00",
+      "sha256": "ae086af472998dbb1c2581755dd057100579104206d8f7b6ea2a65c9030d5680"
+    },
+    "data/processed/interactions.parquet": {
+      "bytes": 182339,
+      "modified_utc": "2026-11-14T23:22:28.315922+00:00",
+      "sha256": "8050302ac2936555a4af1250d2f5abcbee42e5926999d9bc143b654feb4bbcf0"
+    }
+  },
+  "raw_reviews": {
+    "rows": 59688,
+    "apps": 498,
+    "duplicate_recommendationids": 0,
+    "nulls": {
+      "appid": 0,
+      "language": 0,
+      "playtime_at_review": 2,
+      "playtime_forever": 0,
+      "recommendationid": 0,
+      "review": 226,
+      "steamid": 0,
+      "timestamp_created": 0,
+      "timestamp_updated": 0,
+      "voted_up": 0,
+      "votes_funny": 0,
+      "votes_up": 0,
+      "weighted_vote_score": 0
+    },
+    "invalid_appids": 0,
+    "invalid_recommendationids": 0,
+    "blank_after_normalization": 239,
+    "languages": {
+      "english": 59687,
+      "turkish": 1
+    },
+    "created_min_utc": "2017-01-08 10:38:57+00:00",
+    "created_max_utc": "2026-06-23 00:45:41+00:00",
+    "updated_max_utc": "2026-06-23 00:51:49+00:00",
+    "invalid_timestamps": 0,
+    "updates_before_creation": 0,
+    "negative_playtime_at_review": 0,
+    "forever_below_at_review": 1,
+    "raw_apps_without_metadata": []
+  },
+  "normalized_reviews": {
+    "rows": 59449,
+    "apps": 498,
+    "per_app_counts": {
+      "count": 498.0,
+      "mean": 119.37550200803213,
+      "std": 40.290963411723794,
+      "min": 1.0,
+      "25%": 99.0,
+      "50%": 100.0,
+      "75%": 100.0,
+      "max": 200.0
+    },
+    "negative_reviews": 10181,
+    "missing_playtime_at_review": 2,
+    "ids_absent_from_ml_reviews": 44023
+  },
+  "processed": {
+    "games": {
+      "rows": 499,
+      "apps": 499,
+      "columns": [
+        "appid",
+        "categories",
+        "genres",
+        "is_free",
+        "metacritic_score",
+        "name",
+        "release_date",
+        "required_age",
+        "steamspy_positive",
+        "steamspy_negative",
+        "steamspy_owners",
+        "steamspy_average_forever",
+        "steamspy_median_forever",
+        "review_count_collected",
+        "positive_review_count_collected",
+        "negative_review_count_collected"
+      ],
+      "nulls": {
+        "appid": 0,
+        "categories": 0,
+        "genres": 0,
+        "is_free": 0,
+        "metacritic_score": 212,
+        "name": 0,
+        "release_date": 3,
+        "required_age": 0,
+        "steamspy_positive": 0,
+        "steamspy_negative": 0,
+        "steamspy_owners": 0,
+        "steamspy_average_forever": 0,
+        "steamspy_median_forever": 0,
+        "review_count_collected": 0,
+        "positive_review_count_collected": 0,
+        "negative_review_count_collected": 0
+      }
+    },
+    "reviews": {
+      "rows": 15426,
+      "apps": 497,
+      "columns": [
+        "appid",
+        "language",
+        "playtime_at_review",
+        "playtime_forever",
+        "recommendationid",
+        "review",
+        "steamid",
+        "timestamp_created",
+        "timestamp_updated",
+        "voted_up",
+        "votes_funny",
+        "votes_up",
+        "weighted_vote_score",
+        "char_count",
+        "word_count",
+        "unique_word_ratio",
+        "alpha_ratio",
+        "checkbox_marker_count",
+        "template_section_count",
+        "has_known_template_url",
+        "is_checkbox_template",
+        "passes_quality_filter",
+        "gameplay_concept_count",
+        "issue_concept_count",
+        "gameplay_concepts",
+        "issue_concepts",
+        "representation_tier",
+        "selection_quality_score",
+        "selected_for_representation",
+        "selection_rank_within_game"
+      ],
+      "nulls": {
+        "appid": 0,
+        "language": 0,
+        "playtime_at_review": 0,
+        "playtime_forever": 0,
+        "recommendationid": 0,
+        "review": 0,
+        "steamid": 0,
+        "timestamp_created": 0,
+        "timestamp_updated": 0,
+        "voted_up": 0,
+        "votes_funny": 0,
+        "votes_up": 0,
+        "weighted_vote_score": 0,
+        "char_count": 0,
+        "word_count": 0,
+        "unique_word_ratio": 0,
+        "alpha_ratio": 0,
+        "checkbox_marker_count": 0,
+        "template_section_count": 0,
+        "has_known_template_url": 0,
+        "is_checkbox_template": 0,
+        "passes_quality_filter": 0,
+        "gameplay_concept_count": 0,
+        "issue_concept_count": 0,
+        "gameplay_concepts": 0,
+        "issue_concepts": 0,
+        "representation_tier": 0,
+        "selection_quality_score": 0,
+        "selected_for_representation": 0,
+        "selection_rank_within_game": 6193
+      }
+    },
+    "representation_reviews": {
+      "rows": 9233,
+      "apps": 497,
+      "columns": [
+        "appid",
+        "language",
+        "playtime_at_review",
+        "playtime_forever",
+        "recommendationid",
+        "review",
+        "steamid",
+        "timestamp_created",
+        "timestamp_updated",
+        "voted_up",
+        "votes_funny",
+        "votes_up",
+        "weighted_vote_score",
+        "char_count",
+        "word_count",
+        "unique_word_ratio",
+        "alpha_ratio",
+        "checkbox_marker_count",
+        "template_section_count",
+        "has_known_template_url",
+        "is_checkbox_template",
+        "passes_quality_filter",
+        "gameplay_concept_count",
+        "issue_concept_count",
+        "gameplay_concepts",
+        "issue_concepts",
+        "representation_tier",
+        "selection_quality_score",
+        "selected_for_representation",
+        "selection_rank_within_game"
+      ],
+      "nulls": {
+        "appid": 0,
+        "language": 0,
+        "playtime_at_review": 0,
+        "playtime_forever": 0,
+        "recommendationid": 0,
+        "review": 0,
+        "steamid": 0,
+        "timestamp_created": 0,
+        "timestamp_updated": 0,
+        "voted_up": 0,
+        "votes_funny": 0,
+        "votes_up": 0,
+        "weighted_vote_score": 0,
+        "char_count": 0,
+        "word_count": 0,
+        "unique_word_ratio": 0,
+        "alpha_ratio": 0,
+        "checkbox_marker_count": 0,
+        "template_section_count": 0,
+        "has_known_template_url": 0,
+        "is_checkbox_template": 0,
+        "passes_quality_filter": 0,
+        "gameplay_concept_count": 0,
+        "issue_concept_count": 0,
+        "gameplay_concepts": 0,
+        "issue_concepts": 0,
+        "representation_tier": 0,
+        "selection_quality_score": 0,
+        "selected_for_representation": 0,
+        "selection_rank_within_game": 0
+      }
+    },
+    "game_tags": {
+      "rows": 8731,
+      "apps": 499,
+      "columns": [
+        "appid",
+        "tag",
+        "source",
+        "score"
+      ],
+      "nulls": {
+        "appid": 0,
+        "tag": 0,
+        "source": 0,
+        "score": 6742
+      }
+    },
+    "interactions": {
+      "rows": 15426,
+      "apps": 497,
+      "columns": [
+        "steamid",
+        "appid",
+        "voted_up",
+        "playtime_forever",
+        "interaction"
+      ],
+      "nulls": {
+        "steamid": 0,
+        "appid": 0,
+        "voted_up": 0,
+        "playtime_forever": 0,
+        "interaction": 0
+      }
+    }
+  },
+  "metadata_and_tags": {
+    "seed_rows": 500,
+    "metadata_rows": 499,
+    "duplicate_metadata_appids": 0,
+    "seed_apps_without_metadata": [
+      436150
+    ],
+    "metadata_apps_without_reviews": [
+      34330
+    ],
+    "duplicate_tag_keys": 0,
+    "orphan_tag_apps": [],
+    "tag_rows_by_source": {
+      "category": 5381,
+      "steamspy": 1989,
+      "genre": 1361
+    },
+    "tag_apps_by_source": {
+      "category": 498,
+      "genre": 498,
+      "steamspy": 100
+    },
+    "software_genre_flags": [
+      {
+        "appid": 365670,
+        "name": "Blender"
+      },
+      {
+        "appid": 431960,
+        "name": "Wallpaper Engine"
+      },
+      {
+        "appid": 629520,
+        "name": "Soundpad"
+      },
+      {
+        "appid": 1366800,
+        "name": "Crosshair X"
+      }
+    ]
+  },
+  "candidate_survival_coop_cohort": {
+    "rule": "SteamSpy Survival AND Co-op tags; metadata present; no software-genre flag",
+    "apps": [
+      {
+        "appid": 550,
+        "name": "Left 4 Dead 2"
+      },
+      {
+        "appid": 105600,
+        "name": "Terraria"
+      },
+      {
+        "appid": 108600,
+        "name": "Project Zomboid"
+      },
+      {
+        "appid": 221100,
+        "name": "DayZ"
+      },
+      {
+        "appid": 252490,
+        "name": "Rust"
+      },
+      {
+        "appid": 304930,
+        "name": "Unturned"
+      },
+      {
+        "appid": 322330,
+        "name": "Don't Starve Together"
+      },
+      {
+        "appid": 346110,
+        "name": "ARK: Survival Evolved"
+      },
+      {
+        "appid": 381210,
+        "name": "Dead by Daylight"
+      },
+      {
+        "appid": 433850,
+        "name": "Z1 Battle Royale"
+      },
+      {
+        "appid": 526870,
+        "name": "Satisfactory"
+      },
+      {
+        "appid": 578080,
+        "name": "PUBG: BATTLEGROUNDS"
+      },
+      {
+        "appid": 632360,
+        "name": "Risk of Rain 2"
+      },
+      {
+        "appid": 648800,
+        "name": "Raft"
+      },
+      {
+        "appid": 755790,
+        "name": "Ring of Elysium"
+      },
+      {
+        "appid": 892970,
+        "name": "Valheim"
+      },
+      {
+        "appid": 945360,
+        "name": "Among Us"
+      },
+      {
+        "appid": 1172470,
+        "name": "Apex Legends\u2122"
+      },
+      {
+        "appid": 1326470,
+        "name": "Sons Of The Forest"
+      },
+      {
+        "appid": 1623730,
+        "name": "Palworld"
+      },
+      {
+        "appid": 3241660,
+        "name": "R.E.P.O."
+      }
+    ],
+    "normalized_reviews": 4182,
+    "negative_reviews": 583,
+    "reviews_by_app": {
+      "550": 199,
+      "105600": 198,
+      "108600": 200,
+      "221100": 200,
+      "252490": 200,
+      "304930": 200,
+      "322330": 199,
+      "346110": 200,
+      "381210": 200,
+      "433850": 199,
+      "526870": 199,
+      "578080": 199,
+      "632360": 200,
+      "648800": 199,
+      "755790": 200,
+      "892970": 199,
+      "945360": 195,
+      "1172470": 200,
+      "1326470": 198,
+      "1623730": 199,
+      "3241660": 199
+    }
+  },
+  "local_classifier_reports": {
+    "models/artifacts/review_classifier/baseline_1170_report.json": {
+      "epochs": null,
+      "accuracy": 0.7234848484848485,
+      "macro_f1": 0.7173157315731573,
+      "test_reviews": 264
+    },
+    "models/artifacts/review_classifier/baseline_718_report.json": {
+      "epochs": null,
+      "accuracy": 0.7234848484848485,
+      "macro_f1": 0.7173157315731573,
+      "test_reviews": 264
+    },
+    "models/artifacts/review_classifier/baseline_report.json": {
+      "epochs": null,
+      "accuracy": 0.732824427480916,
+      "macro_f1": 0.7312584256491412,
+      "test_reviews": 131
+    },
+    "models/artifacts/review_classifier/hpcc/distilbert-22165515/report.json": {
+      "epochs": 3,
+      "accuracy": 0.821969696969697,
+      "macro_f1": 0.8208360407190817,
+      "test_reviews": 264
+    }
+  },
+  "proposed_six_game_cohort": {
+    "normalized_english_labeled_reviews": 1194,
+    "negative_reviews": 97,
+    "counts_by_app": {
+      "108600": {
+        "reviews": 200,
+        "negative_reviews": 9
+      },
+      "322330": {
+        "reviews": 199,
+        "negative_reviews": 23
+      },
+      "648800": {
+        "reviews": 199,
+        "negative_reviews": 16
+      },
+      "892970": {
+        "reviews": 199,
+        "negative_reviews": 24
+      },
+      "1326470": {
+        "reviews": 198,
+        "negative_reviews": 16
+      },
+      "1623730": {
+        "reviews": 199,
+        "negative_reviews": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+steam:
+  # Fill these in once we choose the exact source mix.
+  app_ids_path: data/raw/steam_app_ids.csv
+  reviews_path: data/raw/steam_reviews.csv
+  metadata_path: data/raw/steam_metadata.csv
+  steamspy_path: data/raw/steamspy_metadata.jsonl
+
+processing:
+  min_reviews_per_game: 25
+  max_reviews_per_game: 500
+  random_seed: 42
+  review_quality:
+    min_chars: 120
+    min_words: 25
+    min_unique_word_ratio: 0.35
+    min_alpha_ratio: 0.60
+    # Exclude checkbox/template boilerplate from pooled review embeddings.
+    exclude_checkbox_templates: true
+    template_min_checkbox_markers: 8
+    template_min_sections: 3
+  representation_relevance:
+    gameplay_concepts:
+      combat: [combat, fighting, gunplay]
+      story: [story, narrative, plot]
+      characters: [character, characters, protagonist, companion, companions]
+      writing: [writing, dialogue]
+      choice: [choice, choices, consequence, consequences]
+      quests: [quest, quests, mission, missions]
+      exploration: [exploration, exploring, open world]
+      worldbuilding: [worldbuilding, world-building, lore]
+      atmosphere: [atmosphere, atmospheric, immersion, immersive]
+      visuals: [graphics, visuals, art style, animation, animations]
+      audio: [soundtrack, music, sound design, voice acting]
+      controls: [controls, control scheme, input lag]
+      movement: [movement, traversal, platforming]
+      progression: [progression, leveling, levelling, skill tree]
+      builds: [build, builds, class, classes, loadout, loadouts]
+      equipment: [weapon, weapons, armor, armour, equipment]
+      enemies: [enemy, enemies, boss, bosses]
+      difficulty: [difficulty, difficult, challenge, challenging]
+      mechanics: [mechanic, mechanics, gameplay loop]
+      level_design: [level design, map design, dungeon, dungeons]
+      pacing: [pacing, pace]
+      replayability: [replayability, replay value, replayable]
+      crafting: [crafting, craft, resource management]
+      base_building: [base building, base-building, settlement building]
+      puzzles: [puzzle, puzzles]
+      stealth: [stealth, sneaking]
+      strategy: [strategy, strategic, tactical, tactics]
+      combat_system: [turn-based, turn based, real-time combat, real time combat]
+      multiplayer: [multiplayer, co-op, coop, pvp, matchmaking]
+      match_structure: [match, matches, round, rounds, lobby, lobbies]
+      teamplay: [team, teams, teammate, teammates, teamwork, team work]
+      roles: [role, roles, support player, tank, healer]
+      communication: [communication, voice chat, text chat, callout, callouts]
+      competition: [competitive, ranked, ranking, esports]
+      balance: [balance, balancing, balanced, overpowered, underpowered, nerf, nerfed, buff, buffed]
+      community: [community, playerbase, player base, toxic, toxicity]
+      customization: [customization, customisation, character creation]
+      inventory: [inventory, inventory management]
+      survival: [survival, hunger, thirst]
+      physics: [physics, destruction system]
+      ai: [enemy ai, companion ai, artificial intelligence]
+    issue_concepts:
+      crashes: [crash, crashes, crashing, crash to desktop]
+      bugs: [bug, bugs, buggy, glitch, glitches]
+      performance: [performance issue, performance issues, optimization, optimisation, stutter, stuttering]
+      servers: [server, servers, connection issue, connection issues]
+      monetization: [microtransaction, microtransactions, pay to win, p2w]
+      dlc: [dlc, downloadable content, season pass]
+      pricing: [price, pricing, overpriced, refund]
+      developers: [developer, developers, devs]
+      updates: [update, updates, patch, patches]
+      business_practices: [greed, greedy, cash grab, cashgrab]
+      review_meta: [review bomb, review bombing, reviews]
+  representation_selection:
+    # Tier A: 2+ gameplay concepts; Tier B: 1; Tier C: no concept match.
+    # Select A/B first, use C only to reach the per-game minimum.
+    min_reviews_per_game: 10
+    max_reviews_per_game: 30
+
+outputs:
+  games: data/processed/games.parquet
+  reviews: data/processed/reviews.parquet
+  representation_reviews: data/processed/representation_reviews.parquet
+  game_tags: data/processed/game_tags.parquet
+  interactions: data/processed/interactions.parquet
